@@ -11,3 +11,6 @@
 ## 链接地址
 + [Advanced-Level](https://pintia.cn/problem-sets/994805342720868352/problems/type/7)
 + [Basic-Level](https://pintia.cn/problem-sets/994805260223102976/problems/type/7)
+
+### Advanced A
++[A1001-格式化输出](./Advanced_2026/A1001.cpp)
