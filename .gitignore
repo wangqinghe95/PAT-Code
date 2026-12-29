@@ -4,3 +4,4 @@ Advanced-C++/a.out
 *.out
 Advanced-C++/build/*
 Advanced-C++/output/*
+*.exe

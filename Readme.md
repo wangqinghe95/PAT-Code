@@ -15,4 +15,5 @@
 ### Advanced A
 + [A1001-格式化输出](./Advanced_2026/A1001.cpp)
 + [A1002-多项式相加](./Advanced_2026/A1002.cpp)
-+ [A1003-DFS用法](./Advanced_2026/A1003.cpp)
++ [A1003-Dijkstra 计算单源最短路径（最短路径条数，最短路径最大权重）](./Advanced_2026/A1003.cpp)
++ [A1004-DFS 求多子树的每层叶节点树](./Advanced_2026/A1004.cpp)
