@@ -15,3 +15,4 @@
 ### Advanced A
 + [A1001-格式化输出](./Advanced_2026/A1001.cpp)
 + [A1002-多项式相加](./Advanced_2026/A1002.cpp)
++ [A1003-DFS用法](./Advanced_2026/A1003.cpp)
